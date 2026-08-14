@@ -1,0 +1,21 @@
+{
+  "name": "smartai-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartAI Chatbot - Full-stack AI Conversational Assistant powered by FastAPI and Google Gemini",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:frontend": "npm --prefix frontend install"
+  },
+  "keywords": [
+    "chatbot",
+    "fastapi",
+    "gemini",
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "author": "amanjarya307",
+  "license": "MIT"
+}
